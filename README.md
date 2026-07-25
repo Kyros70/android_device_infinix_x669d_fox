@@ -1,4 +1,4 @@
-# Team Win Recovery Project (TWRP) Tree for Infinix Hot 30i (X669D)
+# Orange Fox Recovery Project (OFRP) Tree for Infinix Hot 30i (X669D)
 
  created by Kyros70
 
